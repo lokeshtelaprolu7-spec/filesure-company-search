@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="Search a sample of 600 Indian companies by current name, former name or CIN and compare their registration details."
+    />
+    <title>Company search · FileSure</title>
+    <link rel="icon" href="./assets/mark.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/inter.woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="width" aria-label="Main">
+        <a class="brand" href="./" aria-label="FileSure home"
+          ><img src="./assets/mark.svg" alt="" />FileSure</a
+        >
+        <div class="nav-actions">
+          <button id="saved" aria-pressed="false">
+            <i data-icon="bookmark"></i>Saved<span id="saved-count" hidden></span>
+          </button>
+          <span class="divider"></span>
+          <button id="tips" aria-label="Search tips">
+            <i data-icon="help"></i><span>Search tips</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="width">
+          <div class="intro">
+            <h1 id="title">Company search</h1>
+            <p id="subtitle">Explore 600 companies across 10 Indian states.</p>
+          </div>
+          <form id="search" role="search">
+            <div class="field">
+              <i data-icon="search"></i>
+              <input
+                type="search"
+                aria-label="Search by company name, former name or CIN"
+                id="query"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Company name, former name or CIN"
+              />
+              <kbd aria-hidden="true">/</kbd>
+              <button type="button" aria-label="Clear search" id="clear" hidden>
+                <i data-icon="x"></i>
+              </button>
+            </div>
+            <label class="filter">
+              <i data-icon="pin"></i>
+              <select aria-label="State" id="state">
+                <option value="">All states</option>
+              </select>
+              <i data-icon="down"></i>
+            </label>
+            <label class="filter">
+              <i data-icon="status"></i>
+              <select aria-label="Status" id="status">
+                <option value="">All statuses</option>
+              </select>
+              <i data-icon="down"></i>
+            </label>
+            <button class="primary" type="submit" aria-label="Search" id="submit">Search</button>
+          </form>
+        </div>
+      </section>
+      <section class="width directory" aria-label="Company results" id="directory">
+        <div class="toolbar">
+          <div class="heading">
+            <h2 id="section-title" tabindex="-1">All companies</h2>
+            <span id="total" aria-live="polite" aria-atomic="true">…</span>
+            <button id="reset" hidden>Clear all</button>
+          </div>
+          <div class="controls">
+            <label class="sort">
+              <i data-icon="sort"></i>
+              <select aria-label="Sort companies" id="sort">
+                <option value="best">Best match</option>
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+                <option value="name">Name (A–Z)</option>
+                <option value="capital">Highest capital</option>
+              </select>
+              <i data-icon="down"></i>
+            </label>
+            <div class="views" role="group" aria-label="Result layout">
+              <button data-view="list" title="List view" aria-label="List view" aria-pressed="true">
+                <i data-icon="list"></i>
+              </button>
+              <button data-view="grid" title="Grid view" aria-label="Grid view" aria-pressed="false">
+                <i data-icon="grid"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="note" role="status" hidden></div>
+        <div id="results"><div class="empty" role="status">Loading companies…</div></div>
+        <nav id="paging" aria-label="Result pages"></nav>
+      </section>
+    </main>
+    <footer class="width">FileSure <span>·</span> Sample directory of fictional companies</footer>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Enable JavaScript to search this directory.</noscript>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "filesure-company-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Search a sample directory of Indian companies by name, former name or CIN.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

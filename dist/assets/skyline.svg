@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 232" fill="none">
+  <defs>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#baa5f7" stop-opacity=".3"/><stop offset="1" stop-color="#ddd5fc" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="side" x2=".4" y2="1">
+      <stop stop-color="#aa95eb"/><stop offset="1" stop-color="#e0d7fc"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#eee9ff"/><stop offset="1" stop-color="#cfc2f9"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#8e76d9"/><stop offset="1" stop-color="#c3b3f7"/>
+    </linearGradient>
+    <linearGradient id="white" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#e2dafa"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".48" stop-color="white"/><stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <linearGradient id="lateral">
+      <stop stop-color="black"/><stop offset=".24" stop-color="white"/><stop offset=".87" stop-color="white"/><stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <mask id="vert"><rect width="760" height="232" fill="url(#fade)"/></mask>
+    <mask id="hor"><rect width="760" height="232" fill="url(#lateral)"/></mask>
+    <pattern id="v" width="5" height="8" patternUnits="userSpaceOnUse">
+      <path d="M.5 0v8" stroke="#947ade" stroke-width="1.2"/>
+      <path d="M2 0v8" stroke="white" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="stripes" width="10" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#9481d7" stroke-width="1.2" d="M0 2h10"/><path stroke="white" stroke-width="2" d="M0 3.5h10"/>
+    </pattern>
+    <pattern id="windows" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path fill="#a591e8" d="M1 2h3v4H1z"/><path fill="#fff" d="M4 2h1v5H1V6h3z"/>
+    </pattern>
+    <pattern id="grid" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 .4h7M.5 0v8" stroke="#fff" stroke-width="1.1"/>
+    </pattern>
+    <g id="mid">
+      <path d="M1 22L32 9l24 10v150H1Z" fill="url(#glass)"/>
+      <path d="M32 9l24 10v150H32Z" fill="url(#side)"/>
+      <path d="M2 24L32 12v149H2Z" fill="url(#windows)" transform="skewY(0)"/>
+      <path d="M33 12l23 9v126H33Z" fill="url(#grid)" opacity=".56"/>
+      <path d="M0 22L32 9l25 10" stroke="#ae98ef" stroke-width="1.5"/>
+    </g>
+    <g id="tree">
+      <path d="M9 46V22M9 36l-6-7M9 28l5-6" stroke="#9a86db" stroke-width="1.5"/>
+      <path fill="#c7b9f5" d="M8 2C4 4-4 25 2 32s14 1 15-6S14-2 8 2"/>
+      <path fill="#ac95ec" d="M9 2c5 4 3 29-2 33 8 1 13-7 9-21Q13 3 9 2"/>
+    </g>
+  </defs>
+  <g mask="url(#vert)"><g mask="url(#hor)">
+    <circle cx="392" cy="143" r="122" fill="url(#haze)"/>
+    <g fill="white" opacity=".87">
+      <path d="M83 95h162q-4-7-24-7c-7-13-22-14-29-12-11-18-40-14-48 3-15-4-25 1-30 9-19-1-27 2-31 7"/>
+      <path d="M490 79h176c-8-6-20-7-29-6-4-7-15-8-19-6-7-19-38-21-48-2-10-7-25-1-31 7-25-2-40 3-49 7"/>
+      <path d="M241 43h78q-5-4-20-4c-6-14-28-12-34 0q-13-1-24 4"/>
+    </g>
+    <path fill="#dcd4fa" opacity=".88" d="M0 198v-55h27v-18h17v15h31v-28h21v17h15v-24h19V83h8v22h12v39h14v-32h25v-8h10v-4h15v-4h7v24h21V99h24v23h18V83h20v14h29V55h17V43h5v15h9v46h22V79h28v26h18V74h27v36h12V91h30v24h16V99h16v15h18V65h23v59h17v-23h23V86h32v19h18v13h18V88h13v-7h10v9h14v32h45v77Z"/>
+    <g opacity=".65">
+      <use xlink:href="#mid" x="164" y="90"/><use xlink:href="#mid" x="300" y="68"/>
+      <use xlink:href="#mid" x="535" y="83"/><use xlink:href="#mid" x="632" y="114"/>
+    </g>
+    <!-- A stepped office block and two glass towers -->
+    <g transform="translate(226 68)">
+      <path d="M9 11l23-9 21 7v131H9" fill="url(#white)" stroke="#b09aee"/>
+      <path d="M32 2l21 7v131H32" fill="#b9a8ed"/>
+      <g transform="translate(1 25) skewY(-17)"><path fill="url(#glass)" d="M0 0h32v130H0z"/><path fill="url(#stripes)" d="M1 1h31v130H1z"/></g>
+      <g transform="translate(33 15) skewY(19)"><path fill="url(#side)" d="M0 0h29v128H0z"/><path fill="url(#stripes)" opacity=".62" d="M0 2h29v128H0z"/></g>
+    </g>
+    <g transform="translate(344 14)">
+      <path stroke="#a18cde" d="M32 34V5m4 24V15m-8 11V11"/>
+      <g transform="translate(10 24) skewY(-15)">
+        <path fill="url(#white)" stroke="#ab97ed" d="M0 0h35v153H0z"/>
+        <path fill="url(#v)" d="M2 4h31v151H2z"/>
+      </g>
+      <g transform="translate(45 15) skewY(26)">
+        <path fill="#ac98e8" d="M0 0h19v157H0z"/><path fill="url(#grid)" d="M0 3h19v153H0z"/>
+      </g>
+      <g transform="translate(0 40) skewY(-14)">
+        <path fill="url(#glass)" stroke="#a58de8" d="M0 0h46v171H0z"/>
+        <path fill="url(#v)" d="M2 4h44v171H2z"/>
+        <path fill="#fff" opacity=".48" d="M0 26l46-22v39L0 91zm0 77 46-52v10L0 113z"/>
+        <path d="M0 5h46M0 39h46M0 76h46M0 112h46" stroke="#b09beb" stroke-width="2"/>
+      </g>
+      <g transform="translate(46 29) skewY(24)">
+        <path fill="url(#shade)" d="M0 0h29v170H0z"/>
+        <path fill="url(#grid)" d="M0 6h29v164H0z" opacity=".83"/>
+        <path stroke="#9e86dc" stroke-width="1.6" d="M0 4h29M0 39h29M0 76h29M0 112h29"/>
+      </g>
+    </g>
+    <g transform="translate(449 49)">
+      <path d="M7 29L54 1l23 13v153H7Z" fill="url(#white)" stroke="#a694dc" stroke-width="1.2"/>
+      <path d="M54 1l23 13V180H54Z" fill="url(#side)"/>
+      <g transform="translate(13 30) skewY(-29)">
+        <rect width="38" height="140" fill="url(#glass)"/>
+        <rect width="38" height="140" fill="url(#grid)"/>
+        <path fill="white" opacity=".4" d="M0 0h31L0 56zm0 63L38 7v30L0 95Z"/>
+      </g>
+      <g transform="translate(55 8) skewY(28)">
+        <path d="M0 0h21v140H0z" fill="url(#v)"/>
+      </g>
+    </g>
+    <g transform="translate(268 112)">
+      <path d="M0 0h105v90H0Z" fill="url(#white)" stroke="#b9a8ed"/>
+      <path d="M-4 0h112M2 7h99M2 35h99" stroke="#b09aec" stroke-width="3"/>
+      <path d="M6 11h92v18H6zM6 40h92v22H6z" fill="url(#v)"/>
+      <path d="M105 0l23 11v80h-23" fill="url(#side)"/>
+    </g>
+    <use xlink:href="#mid" x="391" y="85"/>
+    <use xlink:href="#mid" x="501" y="102"/>
+    <g transform="translate(570 99) skewY(-10)">
+      <path d="M0 0h54v107H0z" fill="#e8e1ff"/><path d="M3 4h50v102H3z" fill="url(#stripes)"/>
+      <path d="M54 0l23 14v102H54z" fill="#c7b7f5"/>
+    </g>
+    <g opacity=".9">
+      <use xlink:href="#tree" x="188" y="128"/><use xlink:href="#tree" x="204" y="119"/>
+      <use xlink:href="#tree" x="222" y="133"/><use xlink:href="#tree" x="449" y="122"/>
+      <use xlink:href="#tree" x="477" y="131"/><use xlink:href="#tree" x="552" y="113"/>
+      <use xlink:href="#tree" x="566" y="132"/><use xlink:href="#tree" x="650" y="118"/>
+    </g>
+    <g stroke="#9278d6" stroke-width="1.6" stroke-linecap="round">
+      <path d="M282 58q6 0 8 5 2-6 9-7M305 46q4 0 6 3 2-4 6-4M542 39q4 0 6 4 2-5 7-5M556 26q6 0 9 5 2-6 8-6"/>
+    </g>
+  </g></g>
+</svg>
